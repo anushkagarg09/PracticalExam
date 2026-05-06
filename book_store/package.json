@@ -1,0 +1,26 @@
+{
+  "name": "aashi-garg",
+  "version": "1.0.0",
+  "description": "practical",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anushkagarg09/PracticalExam.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/anushkagarg09/PracticalExam/issues"
+  },
+  "homepage": "https://github.com/anushkagarg09/PracticalExam#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.1"
+  }
+}
